@@ -1,0 +1,4 @@
+* text=auto eol=lf
+evidence/crosslink_pause/digital.csv -text
+evidence/crosslink_digital_pause/*/digital.csv -text
+*.mem -text

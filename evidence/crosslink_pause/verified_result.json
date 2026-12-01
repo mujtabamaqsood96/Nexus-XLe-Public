@@ -1,0 +1,28 @@
+{
+  "scope": "camera-backed PAUSE detection to command with saved VLA replay and internal simulated servos",
+  "stop_probe_captured": false,
+  "csv_sha256": "c2c39c38f4bf577d39d1f663e19cf44a1b044b410be9b75e9bea6aca7ec66951",
+  "sample_rate_hz": 8000000,
+  "channels_pause_bus_replay": [
+    0,
+    1,
+    2
+  ],
+  "replay_start_s": 0.0,
+  "replay_end_s": 3.300246375,
+  "prestop_bus_b_goals": 132,
+  "replay_pass_at_detection": 1,
+  "observed_bus_b_holds": 5,
+  "pause_s": 1.09759575,
+  "first_read_s": 1.097596,
+  "first_changed_write_s": 1.09794075,
+  "first_changed_write_hex": "ffff0305032a1d08a5",
+  "detection_to_first_write_ms": 0.3450000000000397,
+  "status": "pass",
+  "capture_from_replay_start_s": 5.100000125,
+  "post_replay_pause_edges": 198,
+  "latest_pause_from_start_s": 5.096615625,
+  "post_replay_bus_b_edges": 0,
+  "post_replay_bus_b_packets": 0,
+  "goals_suppressed": 264
+}

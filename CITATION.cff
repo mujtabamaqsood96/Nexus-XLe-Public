@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you refer to this project, please cite this repository."
+title: Nexus-XLe
+type: software
+authors:
+  - given-names: Mujtaba
+    family-names: Maqsood
+repository-code: "https://github.com/mujtabamaqsood96/Nexus-XLe-Public"

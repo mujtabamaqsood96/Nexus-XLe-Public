@@ -1,0 +1,50 @@
+{
+  "mode": "saved_input_cuda",
+  "load": {
+    "load_and_warmup_ms": 98792.16080001788,
+    "warmup_ms": 17304.82269998174
+  },
+  "attempts": 30,
+  "statuses": {
+    "complete": 28,
+    "refused": 2
+  },
+  "metrics": {
+    "queue_ms": {
+      "n": 30,
+      "median": 0.40354999999999996,
+      "p95": 0.8221,
+      "max": 1.3128
+    },
+    "vla_processing_ms": {
+      "n": 30,
+      "median": 333.5691,
+      "p95": 413.945,
+      "max": 426.751
+    },
+    "preparation_ms": {
+      "n": 30,
+      "median": 16.02885,
+      "p95": 28.1669,
+      "max": 570.0821
+    },
+    "saved_input_to_plan_ready_ms": {
+      "n": 28,
+      "median": 351.0258,
+      "p95": 442.5378,
+      "max": 842.5576
+    },
+    "planned_horizon_ms": {
+      "n": 30,
+      "median": 1100.0,
+      "p95": 1100.0,
+      "max": 1100.0
+    },
+    "virtual_dispatch_span_ms": {
+      "n": 28,
+      "median": 1063.1584,
+      "p95": 1083.0301,
+      "max": 1083.3351
+    }
+  }
+}

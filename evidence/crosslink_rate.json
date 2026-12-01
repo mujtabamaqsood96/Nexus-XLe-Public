@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "checks": {
+    "complete": true,
+    "sensor_mode": true,
+    "period": true,
+    "raster": true,
+    "zero_malformed": true,
+    "matched_advances": true,
+    "fs_sequence_modulo_four": true,
+    "fe_sequence_modulo_four": true,
+    "row_timing_and_fe_alignment": true,
+    "distinct_completed_frames": true
+  },
+  "verified_packets": 722,
+  "paired_samples": 39,
+  "pins_verified": 282,
+  "sensor_fs_fe_csi_good_pixel_good_result_csi_bad_pixel_bad_advances": [
+    1078,
+    1078,
+    1079,
+    1079,
+    1078,
+    1078,
+    0,
+    0
+  ],
+  "exact_matched_advances": 1050,
+  "observed_fs_fe_period_cycles": [
+    [
+      218112,
+      218112
+    ]
+  ],
+  "observed_fps": [
+    110.03521126760563
+  ],
+  "observed_csi_min_max_rows_bytes_pixel_min_max_rows": [
+    [
+      640,
+      640,
+      240,
+      153600,
+      640,
+      640,
+      240
+    ]
+  ],
+  "observed_sensor_bytes_from_pll": [
+    "740a77011c03003f003f0104000100010000010001000118"
+  ],
+  "observed_integration_lines": [
+    260
+  ],
+  "stats_cycles": {
+    "fs_to_first_header": {
+      "min": 385,
+      "median": 385,
+      "max": 385
+    },
+    "first_to_last_header": {
+      "min": 183552,
+      "median": 183552,
+      "max": 183552
+    },
+    "last_payload_to_fe": {
+      "min": 71,
+      "median": 71,
+      "max": 71
+    },
+    "fs_to_fe": {
+      "min": 184649,
+      "median": 184649,
+      "max": 184649
+    },
+    "row_gap_min": {
+      "min": 768,
+      "median": 768,
+      "max": 768
+    },
+    "row_gap_max": {
+      "min": 768,
+      "median": 768,
+      "max": 768
+    },
+    "previous_fe_to_fs": {
+      "min": 33463,
+      "median": 33463,
+      "max": 33463
+    },
+    "last_header_to_fe": {
+      "min": 712,
+      "median": 712,
+      "max": 712
+    },
+    "first_header_to_last_payload": {
+      "min": 184193,
+      "median": 184193,
+      "max": 184193
+    },
+    "fs_to_last_payload": {
+      "min": 184578,
+      "median": 184578,
+      "max": 184578
+    },
+    "proposed_budget_after_fe": {
+      "min": 33463,
+      "median": 33463,
+      "max": 33463
+    },
+    "proposed_budget_after_last_payload": {
+      "min": 33534,
+      "median": 33534,
+      "max": 33534
+    }
+  },
+  "stats_ms": {
+    "fs_to_first_header": {
+      "min": 0.016041666666666666,
+      "median": 0.016041666666666666,
+      "max": 0.016041666666666666
+    },
+    "first_to_last_header": {
+      "min": 7.648,
+      "median": 7.648,
+      "max": 7.648
+    },
+    "last_payload_to_fe": {
+      "min": 0.002958333333333333,
+      "median": 0.002958333333333333,
+      "max": 0.002958333333333333
+    },
+    "fs_to_fe": {
+      "min": 7.693708333333333,
+      "median": 7.693708333333333,
+      "max": 7.693708333333333
+    },
+    "row_gap_min": {
+      "min": 0.032,
+      "median": 0.032,
+      "max": 0.032
+    },
+    "row_gap_max": {
+      "min": 0.032,
+      "median": 0.032,
+      "max": 0.032
+    },
+    "previous_fe_to_fs": {
+      "min": 1.3942916666666667,
+      "median": 1.3942916666666667,
+      "max": 1.3942916666666667
+    },
+    "last_header_to_fe": {
+      "min": 0.029666666666666668,
+      "median": 0.029666666666666668,
+      "max": 0.029666666666666668
+    },
+    "first_header_to_last_payload": {
+      "min": 7.674708333333333,
+      "median": 7.674708333333333,
+      "max": 7.674708333333333
+    },
+    "fs_to_last_payload": {
+      "min": 7.69075,
+      "median": 7.69075,
+      "max": 7.69075
+    },
+    "proposed_budget_after_fe": {
+      "min": 1.3942916666666667,
+      "median": 1.3942916666666667,
+      "max": 1.3942916666666667
+    },
+    "proposed_budget_after_last_payload": {
+      "min": 1.39725,
+      "median": 1.39725,
+      "max": 1.39725
+    }
+  },
+  "proposed_period_cycles": 218112,
+  "proposed_period_ms": 9.088,
+  "proposed_fps": 110.03521126760563,
+  "measured_fe_window_fits_proposed_period": true,
+  "measured_payload_fits_proposed_period": true,
+  "uart_closed": true,
+  "bitstream_sha256": "0db8dd863b88323686a65ab4db398c04f622da18a325f49f9d764c52303b454c",
+  "report_sha256": "109453b931e72a45aa33a98eb27826de7e78aaf3773ccea1a1b27dfc45fbcf97",
+  "audit_script_sha256": "ebb0e247b32c4f39d11b181527a011228544ea90c4a461ddc4da6842f55b0e79"
+}
