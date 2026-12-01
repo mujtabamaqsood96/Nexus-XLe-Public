@@ -6,6 +6,8 @@ Nexus-XLe is a robotics research prototype for vision-language-action (VLA) cont
 
 *The physical arms pass a ball using programmed joint targets. The MuJoCo panels replay measured joint positions and show the ball moving with its logged holder.*
 
+[Watch the handover, PAUSE recovery and MuJoCo bar lift](docs/demos.md)
+
 ## Start here
 
 | What you want to do | Guide |
