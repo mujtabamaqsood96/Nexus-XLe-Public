@@ -1,35 +1,34 @@
 # Nexus-XLe
 
-Nexus-XLe is a robotics research prototype for vision-language-action (VLA) control of two XLeRobot arms. It combines a learned primary-arm policy, copy and mirror coordination, and an FPGA that can intervene while the robot is executing a sequence of commands.
+When two robot arms pass a ball, one gripper must close before the other lets go. What happens if the robot needs to pause or change course after it has already been told to move?
+
+Nexus-XLe reads printed signs to change what happens next. **PAUSE** tells the arms to hold their position. **AVOID** asks them to take a higher or lower path. In a separate experiment, the robot learned to move a book while the second arm mirrored or copied the first.
+
+[Understand the project](docs/project.md) · [Watch the demos](docs/demos.md) · [Try it with Python](docs/quick-start.md)
 
 ![Physical centre-route ball handover and the corresponding MuJoCo joint replay](docs/media/ball-handover.png)
 
 *The physical arms pass a ball using programmed joint targets. The MuJoCo panels replay measured joint positions and show the ball moving with its logged holder.*
 
-[Watch the handover, PAUSE recovery and MuJoCo bar lift](docs/demos.md)
-
-## Start here
+## Explore the project
 
 | What you want to do | Guide |
 | --- | --- |
-| Run a trace check or a Python example | [Quick start](docs/quick-start.md) |
-| Learn how the arms, policy and FPGA work together | [Project overview](docs/project.md) · [FPGA architecture](docs/architecture.md) |
-| Decode PAUSE and AVOID markers on saved images | [Marker tutorial](docs/marker-tutorial.md) · [Sample inputs](examples/markers/) |
-| Recompute the reported timing and find individual trials | [Reproduction guide](docs/reproduce-results.md) |
-| Run the Verilog and SystemVerilog testbenches | [FPGA simulation guide](fpga/README.md) |
-| Find upstream projects and background reading | [Resources](docs/resources.md) |
+| How did the arms learn to move and locate the book? | [Learning and vision experiments](docs/learning-and-vision.md) |
+| How does the controller decide what to send to each motor? | [FPGA architecture](docs/architecture.md) · [FPGA simulations](fpga/README.md) |
+| What was measured and how can I check it? | [FPGA results](docs/results.md) · [Reproduction guide](docs/reproduce-results.md) |
+| Where are the topics from the viva? | [Viva topic guide](docs/viva-guide.md) · [Research background](docs/resources.md#research-behind-the-design) |
 
 ## Results at a glance
 
 | Experiment | Result |
 | --- | --- |
-| MuJoCo follower tracking | All 36 trajectory means below 5 cm, with an overall mean of 1.8 cm |
-| CrossLink-NX digital PAUSE replay | 0.403 ms median and 0.485 ms maximum from completed stored frame to first changed hold write, across nine trials |
-| CrossLink-NX live-camera PAUSE replay | 0.345 ms from detector decision to first changed hold write in the isolated replay |
-| CrossLink-NX held-sign recognition at 110.035 results/s | PAUSE 329/330, AVOID 257/330 against a 297/330 threshold |
-| Book localisation on reused real photos | 8.645 to 6.365 px median group-mean box-centre error after adding lighting and colour variation to synthetic training |
+| Learning in MuJoCo | The lead arm reproduced eight taught movements. Flow matching passed 24 of 24 follower tests in the three-method comparison. |
+| Moving a book on the real rig | One arm followed the learned targets. The other mirrored the approach and copied the carry. A separate policy trained only in simulation did not complete a physical transfer trial. |
+| Interrupting the real ball pass | PAUSE held both arms, and AVOID selected a higher or lower preset route. In a separate bench test, the first hold command began a median of 0.403 ms after a stored image was ready. |
+| Finding a book in real photos | Varying the lighting and colour of the simulated training images reduced median location error by 26% on the same set of 27 development photos. |
 
-The two FPGA timing experiments used simulated servo replies. See the [measurement methods and results](docs/results.md) and the [physical and simulation trial details](docs/project.md#what-the-experiments-showed).
+The bench result measures when the first hold command starts. The time for real motors to stop remains unmeasured. [Experimental scope and outcomes](docs/project.md#what-the-experiments-showed)
 
 ## Verify the recorded PAUSE replays
 

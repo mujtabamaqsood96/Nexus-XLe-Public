@@ -25,3 +25,13 @@ The clip begins after the PAUSE card has left the camera view. The dashboard sti
 A learned run in MuJoCo shows a two-arm grasp and lift. The side view shows the overall motion. Near the end, the wrist views show the yellow bar rise and reveal the supports underneath. [Project overview](project.md)
 
 [Open MP4 · 30.1 s](media/mujoco-bar-lift.mp4?raw=true)
+
+## PAUSE and AVOID in simulation
+
+[![MuJoCo arms use the high route while the simulated camera sees an AVOID card low in its view](media/mujoco-signs.png)](media/mujoco-signs.mp4?raw=true)
+
+The simulated bench shows the normal pass, a low AVOID card selecting the higher preset, a high AVOID card selecting the lower preset, and both arms holding during PAUSE before resuming. Watch the simulated camera on the right and the highlighted state along the bottom. [How the controller protects the ball pass](architecture.md#how-the-ball-pass-is-protected)
+
+[Open MP4 · 28.8 s](media/mujoco-signs.mp4?raw=true)
+
+The [physical book experiment](learning-and-vision.md#physical-book-move) shows a separate example of learned motion and copy/mirror coordination on the real rig.

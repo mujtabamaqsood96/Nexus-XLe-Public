@@ -20,10 +20,12 @@ The high-rate configuration used a 640 × 240 RAW8 sensor output and alternate c
 
 | Steady recognition trial | PAUSE | AVOID |
 | --- | ---: | ---: |
-| 58.74 fps | 176/176 | 166/176 |
-| 110.035 fps | 329/330 | 257/330 |
+| 58.74 frames/s | 176/176 (100%) | 166/176 (94.3%) |
+| 110.035 frames/s | 329/330 (99.7%) | 257/330 (77.9%) |
 
-Both markers passed at 58.74 fps. At 110.035 fps, PAUSE passed and AVOID fell short of the 297/330 threshold. These counts describe steady-sign bench windows. A rate of 120 fps remained a design target.
+At 110.035 frames/s each sign was held still for about three seconds. PAUSE passed the 90% target (297/330) and AVOID fell short. Uneven lighting across AVOID's four separate white patches is one possible explanation. The slower trial used a different alignment, so the effect of lighting was not isolated. Both markers passed in that slower trial.
+
+The earlier Lattice-based Human Counting setup produced about 30 results/s. The later sign setup used a smaller sensor raster, shorter frame gaps and a rule-based decoder. The figures describe different tasks and camera configurations. A rate of 120 frames/s remained a design target. [Lattice reference design](https://www.latticesemi.com/Products/DesignSoftwareAndIP/IntellectualProperty/ReferenceDesigns/ReferenceDesign03/ObjectCounting)
 
 ## CrossLink-NX isolated command replay
 
