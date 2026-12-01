@@ -132,9 +132,9 @@ def evaluate(output: Path, negative_dirs=(), use_synthetic=True, manifest=None):
             if frame is None:
                 raise ValueError(f"unreadable input image: {path}")
             qvga = cv2.resize(frame, (320, 240), interpolation=cv2.INTER_AREA)
-            case_id = f"saved_{len(inputs):03d}_{path.parent.name}_{path.stem}"
+            case_id = f"saved_{len(inputs):03d}"
             cases.append((case_id, qvga, None, "saved_negative"))
-            inputs.append(dict(case_id=case_id, path=str(path.resolve()), sha256=sha256(path),
+            inputs.append(dict(case_id=case_id, sha256=sha256(path),
                                original_shape=list(frame.shape), transform="INTER_AREA resize to 320x240"))
     manifest_provenance = None
     if manifest is not None:
@@ -142,7 +142,7 @@ def evaluate(output: Path, negative_dirs=(), use_synthetic=True, manifest=None):
         labels = json.loads(manifest.read_text(encoding="utf-8"))
         if not isinstance(labels, list) or not labels:
             raise ValueError("manifest must be a nonempty JSON list of {path, expected} objects")
-        manifest_provenance = dict(path=str(manifest), sha256=sha256(manifest))
+        manifest_provenance = dict(sha256=sha256(manifest))
         for i, entry in enumerate(labels):
             if not isinstance(entry, dict) or "path" not in entry or "expected" not in entry:
                 raise ValueError("each manifest image requires path and expected")
@@ -155,7 +155,7 @@ def evaluate(output: Path, negative_dirs=(), use_synthetic=True, manifest=None):
             case_id = f"labelled_{i:03d}"
             cases.append((case_id, cv2.resize(frame, (320, 240), interpolation=cv2.INTER_AREA),
                           entry["expected"], "labelled_positive" if entry["expected"] else "labelled_negative"))
-            inputs.append(dict(case_id=case_id, path=str(path), sha256=sha256(path),
+            inputs.append(dict(case_id=case_id, sha256=sha256(path),
                                original_shape=list(frame.shape), transform="INTER_AREA resize to 320x240"))
     if not cases:
         raise ValueError("no evaluation inputs")

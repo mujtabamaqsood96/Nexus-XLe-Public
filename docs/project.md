@@ -1,6 +1,6 @@
 # Project overview
 
-Nexus-XLe is a two-arm robotics prototype developed for the Universiti Teknologi PETRONAS final-year project *Vision Language Action (VLA) for collaborative robot control*. It investigates how two low-cost arms can coordinate while a host produces actions in chunks.
+Nexus-XLe investigates how two low-cost arms can coordinate while a host produces actions in chunks. The prototype explores learned motion, programmed handovers and visual intervention at the command bus.
 
 ## System design
 

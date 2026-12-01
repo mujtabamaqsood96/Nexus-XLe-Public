@@ -10,7 +10,7 @@
 | Channel 1 | Simulated servo bus B transmit, 1 Mbaud UART |
 | Channel 2 | Active replay marker |
 
-[`replay_goals.json`](crosslink_pause/replay_goals.json) contains the retimed saved goals, bus IDs and simulated present positions used to verify packet payloads. [`verified_result.json`](crosslink_pause/verified_result.json) records the trace-only checks from the original capture audit. The verifier recomputes the trace SHA-256 and the command and timing fields. Run it using the [quick start](../README.md#verify-the-recorded-pause-replays).
+[`replay_goals.json`](crosslink_pause/replay_goals.json) contains the retimed saved goals, bus IDs and simulated present positions used to verify packet payloads. [`verified_result.json`](crosslink_pause/verified_result.json) records the trace-only checks from the original capture audit. The verifier recomputes the trace SHA-256 and the command and timing fields. Run it using the [README commands](../README.md#verify-the-recorded-pause-replays).
 
 ### Regenerate the timing figure
 

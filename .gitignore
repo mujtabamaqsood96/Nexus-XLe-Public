@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 build/
 qrun.out/
+qrun.log
 *.wlf
 transcript
 modelsim.ini

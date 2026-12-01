@@ -1,0 +1,6 @@
+[
+  {"path": "pause.png", "expected": "PAUSE"},
+  {"path": "avoid-rotated.png", "expected": "AVOID"},
+  {"path": "pause-cell-flip.png", "expected": null},
+  {"path": "blank.png", "expected": null}
+]
