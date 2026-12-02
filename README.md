@@ -30,6 +30,10 @@ Nexus-XLe reads printed signs to change what happens next. **PAUSE** tells the a
 
 The bench result measures when the first hold command starts. The time for real motors to stop remains unmeasured. [Experimental scope and outcomes](docs/project.md#what-the-experiments-showed)
 
+## Download the research snapshot
+
+Use the [v0.1.0 release](https://github.com/mujtabamaqsood96/Nexus-XLe-Public/releases/tag/v0.1.0) for a versioned copy of the code, demos and evidence. Under **Assets**, choose **Source code (zip)** or **Source code (tar.gz)**, extract it, then follow the commands below or the [Python quick start](docs/quick-start.md). Cite the release tag when sharing a reproduced result.
+
 ## Verify the recorded PAUSE replays
 
 Run from the repository root with Python 3.10 or later. Both trace checks use the standard library.
