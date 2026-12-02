@@ -4,11 +4,11 @@ When two robot arms pass a ball, one gripper must close before the other lets go
 
 Nexus-XLe reads printed signs to change what happens next. **PAUSE** tells the arms to hold their position. **AVOID** asks them to take a higher or lower path. In a separate experiment, the robot learned to move a book while the second arm mirrored or copied the first.
 
-[Understand the project](docs/project.md) · [Watch the demos](docs/demos.md) · [Try it with Python](docs/quick-start.md)
+[Understand the project](docs/project.md) · [Watch the demos](docs/demos.md) · [Try it with Python](docs/quick-start.md) · [Download v0.1.0](https://github.com/mujtabamaqsood96/Nexus-XLe-Public/releases/tag/v0.1.0)
 
-![Physical centre-route ball handover and the corresponding MuJoCo joint replay](docs/media/ball-handover.png)
+[![Play the physical centre-route ball handover and corresponding MuJoCo joint replay](docs/media/ball-handover.png)](docs/media/ball-handover.mp4?raw=true)
 
-*The physical arms pass a ball using programmed joint targets. The MuJoCo panels replay measured joint positions and show the ball moving with its logged holder.*
+*The physical arms pass a ball using programmed joint targets. The MuJoCo panels replay the measured joint positions.* [Play the 10.5-second clip](docs/media/ball-handover.mp4?raw=true)
 
 ## Explore the project
 
@@ -29,6 +29,10 @@ Nexus-XLe reads printed signs to change what happens next. **PAUSE** tells the a
 | Finding a book in real photos | Varying the lighting and colour of the simulated training images reduced median location error by 26% on the same set of 27 development photos. |
 
 The bench result measures when the first hold command starts. The time for real motors to stop remains unmeasured. [Experimental scope and outcomes](docs/project.md#what-the-experiments-showed)
+
+## Download the research snapshot
+
+The tagged snapshot contains the code, demos and evidence used in the reproduction guide. Extract the [source ZIP](https://github.com/mujtabamaqsood96/Nexus-XLe-Public/archive/refs/tags/v0.1.0.zip), then follow the commands below or the [Python quick start](docs/quick-start.md). For research references, use the [citation metadata](CITATION.cff) for v0.1.0.
 
 ## Verify the recorded PAUSE replays
 
