@@ -1,6 +1,11 @@
 cff-version: 1.2.0
-message: "If you refer to this project, please cite this repository."
+message: "Cite this release when referring to the Nexus-XLe research snapshot."
 title: Nexus-XLe
 type: software
 authors:
   - name: "Nexus-XLe Project"
+version: "0.1.0"
+date-released: "2026-12-02"
+commit: "932c76330dd96f3a37aba354dca90227bcaae47b"
+url: https://github.com/mujtabamaqsood96/Nexus-XLe-Public/releases/tag/v0.1.0
+repository-code: https://github.com/mujtabamaqsood96/Nexus-XLe-Public
